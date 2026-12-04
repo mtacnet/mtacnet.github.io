@@ -1,6 +1,6 @@
-# mtacnet.fr
+# mtacnet.github.io
 
-Ceci est mon [blog](https://mtacnet.fr) personnel.
+Ceci est mon [blog](https://mtacnet.github.io) personnel.
 
 Vous y trouverez divers posts traitant de sujets techniques (ou pas).
 
